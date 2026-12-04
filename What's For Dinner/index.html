@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>What's For Dinner</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <!-- ================= HEADER ================= -->
+    <header class="header">
+      <div class="header-inner">
+        <div class="brand">
+          <div class="brand-logo">
+            <img class="ico" src="./iamges/icons/logo.svg" alt="" />
+          </div>
+          <div>
+            <h1 class="brand-title">What's For Dinner</h1>
+            <p class="brand-sub">Your daily meal inspiration</p>
+          </div>
+        </div>
+
+        <div class="header-actions">
+          <button class="icon-btn" id="headerSave" title="Saved recipes">
+            <img
+              class="ico"
+              src="./iamges/icons/bookmark.svg"
+              alt=""
+            />
+          </button>
+          <button class="icon-btn" title="History">
+            <img class="ico" src="./iamges/icons/history.svg" alt="" />
+          </button>
+          <button class="icon-btn" title="Settings">
+            <img class="ico" src="./iamges/icons/settings.svg" alt="" />
+          </button>
+          <img class="avatar" src="./iamges/avatar-3.jpg" alt="Profile" />
+        </div>
+      </div>
+    </header>
+
+    <!-- ================= MAIN CARD ================= -->
+    <main class="main">
+      <article class="recipe-card" id="recipeCard">
+        <!-- Left: image -->
+        <div class="recipe-media">
+          <img id="mealImage" class="meal-image" src="" alt="" />
+          <div class="rating-badge">
+            <img class="ico star" src="./iamges/icons/star.svg" alt="" />
+            <strong id="mealRating">4.5</strong>
+            <span id="mealReviews">(156 reviews)</span>
+          </div>
+
+          <div class="stats-box">
+            <div class="stat">
+              <img class="stat-icon" src="./iamges/icons/prep-time.svg" alt="" />
+              <span class="stat-label">Prep Time</span>
+              <strong class="stat-value" id="prepTime">20 min</strong>
+            </div>
+            <div class="stat">
+              <img class="stat-icon" src="./iamges/icons/cook-time.svg" alt="" />
+              <span class="stat-label">Cook Time</span>
+              <strong class="stat-value" id="cookTime">35 min</strong>
+            </div>
+            <div class="stat">
+              <img class="stat-icon" src="./iamges/icons/servings.svg" alt="" />
+              <span class="stat-label">Servings</span>
+              <strong class="stat-value" id="servings">2 people</strong>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: details -->
+        <div class="recipe-body" id="recipeBody">
+          <div class="tags">
+            <span class="tag tag-level" id="mealLevel">Easy</span>
+            <span class="tag tag-cuisine" id="mealCuisine">Mediterranean</span>
+          </div>
+
+          <div class="title-row">
+            <h2 class="meal-title" id="mealTitle">Meal name</h2>
+            <div class="title-actions">
+              <button class="sq-btn" id="saveBtn" title="Save recipe">
+                <img
+                  class="ico"
+                  src="./iamges/icons/save.svg"
+                  alt=""
+                />
+              </button>
+              <button class="sq-btn" id="shareBtn" title="Share recipe">
+                <img class="ico" src="./iamges/icons/share.svg" alt="" />
+              </button>
+            </div>
+          </div>
+          <p class="meal-desc" id="mealDesc">Description</p>
+
+          <div class="warning" id="warning">
+            <img class="warn-ico" src="./iamges/icons/warning.svg" alt="" />
+            <div>
+              <strong>Extended Preparation Time</strong>
+              <p>
+                This recipe requires more than 45 minutes to prepare. Plan
+                accordingly!
+              </p>
+            </div>
+          </div>
+
+          <!-- Tabs -->
+          <nav class="tabs">
+            <button class="tab active" data-tab="ingredients">
+              <img class="ico" src="./iamges/icons/tab-ingredients.svg" alt="" />
+              Ingredients
+            </button>
+            <button class="tab" data-tab="instructions">
+              <img class="ico" src="./iamges/icons/tab-instructions.svg" alt="" />
+              Instructions
+            </button>
+            <button class="tab" data-tab="nutrition">
+              <img class="ico" src="./iamges/icons/tab-nutrition.svg" alt="" /> Nutrition
+            </button>
+            <button class="tab" data-tab="tips">
+              <img class="ico" src="./iamges/icons/tab-tips.svg" alt="" /> Chef's Tips
+            </button>
+          </nav>
+
+          <div class="tab-panel" id="tabPanel"></div>
+
+          <div class="card-footer">
+            <button class="try-btn" id="tryBtn">
+              <img class="ico" src="./iamges/icons/refresh.svg" alt="" /> Try Another
+              Recipe
+            </button>
+          </div>
+        </div>
+      </article>
+    </main>
+    
+    <div id="mealImages" hidden>
+      <img
+        data-meal="quinoa-bowl"
+        src="./iamges/Mediterranean Quinoa Bowl.avif "
+        alt="Mediterranean Quinoa Bowl"
+      />
+      <img data-meal="pad-thai" src="./iamges/Pad Thai.avif" alt="Pad Thai" />
+      <img
+        data-meal="teriyaki-bowl"
+        src="./iamges/Teriyaki Chicken Bowl.avif"
+        alt="Teriyaki Chicken Bowl"
+      />
+      <img
+        data-meal="shrimp-scampi"
+        src="./iamges/Shrimp Scampi.avif"
+        alt="Shrimp Scampi"
+      />
+      <img
+        data-meal="veg-curry"
+        src="./iamges/Vegetable Curry.avif"
+        alt="Vegetable Curry"
+      />
+      <img
+        data-meal="beef-tacos"
+        src="./iamges/Shrimp Scampi.avif"
+        alt="Beef Tacos"
+      />
+      <img
+        data-meal="margherita"
+        src="./iamges/Margherita Pizza.avif"
+        alt="Margherita Pizza"
+      />
+      <img
+        data-meal="carbonara"
+        src="./iamges/Creamy Spaghetti Carbonara.avif"
+        alt="Creamy Spaghetti Carbonara"
+      />
+      <img
+        data-meal="moussaka"
+        src="./iamges/Greek Moussaka.avif"
+        alt="Greek Moussaka"
+      />
+      <img
+        data-meal="beef-burger"
+        src="./iamges/Classic Beef Burger.avif"
+        alt="Classic Beef Burger"
+      />
+      <img
+        data-meal="lasagna"
+        src="./iamges/Lasagna Bolognese.avif"
+        alt="Lasagna Bolognese"
+      />
+    </div>
+
+    <div id="iconPaths" hidden>
+      <img src="./iamges/icons/calories.svg" alt="" />
+      <img src="./iamges/icons/protein.svg" alt="" />
+      <img src="./iamges/icons/carbs.svg" alt="" />
+      <img src="./iamges/icons/fat.svg" alt="" />
+      <img src="./iamges/icons/fiber.svg" alt="" />
+      <img src="./iamges/icons/sodium.svg" alt="" />
+      <img src="./iamges/icons/tip-check.svg" alt="" />
+    </div>
+
+    <div class="toast" id="toast"></div>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
